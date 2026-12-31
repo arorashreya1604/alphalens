@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#5B5BD6"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5FB"
+textColor = "#22263F"
+linkColor = "#5B5BD6"
+borderColor = "#DDE0EE"
+showWidgetBorder = true
+baseRadius = "6px"
+baseFontSize = 15
+font = "Inter, 'Segoe UI', Arial, sans-serif"
+dataframeHeaderBackgroundColor = "#F4F5FB"
+chartCategoricalColors = ["#5B5BD6", "#2BB3A3", "#F2A541", "#E0607E", "#8A90A8"]
+
+[theme.sidebar]
+backgroundColor = "#F4F5FB"
+secondaryBackgroundColor = "#FFFFFF"
